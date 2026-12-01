@@ -8,7 +8,7 @@ Use the [same memoryless forward access and unhalved diamond norm](model.md) as 
 
 | Target | Fixed-dimension query complexity | Regime |
 | --- | --- | --- |
-| Liouville evolution at time $`t`$ | $`\Theta_d(\max\{1,t^2/\epsilon\})`$ | $`0\lt\epsilon\le1/8`$, $`|t|\ge8\pi\epsilon`$ |
+| Liouville evolution at time $`t`$ | $`\Theta_d(\max\{1,t^2/\epsilon\})`$ | $`0\lt\epsilon\le1/8`$, $`\lvert t\rvert\ge8\pi\epsilon`$ |
 | Complete unitary channel with exact designated block $`\mathsf H(L_{\mathcal E})/\pi`$ | $`\Theta_d(1/\delta)`$ | Sufficiently small $`\delta`$ |
 
 The existing [collision compiler](collision-compiler.md#finite-budget-theorem) supplies the evolution upper bound. The [averaged calibration construction below](#fixed-dimension-block-construction) closes the remaining logarithms in block accuracy at fixed dimension. The [collision-based block construction](block-encoding.md) retains the better dimension bound. For $`|t|\le\epsilon/2`$, the zero-query identity meets the evolution error by $`\|\mathsf H(L_{\mathcal E})\|=1`$. The constant-factor band between these time regimes is open here.
