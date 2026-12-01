@@ -1,6 +1,6 @@
 # Thirty milestones for Quantum Channel Coherentization
 
-This is a common understanding map for the scientific contribution. It has exactly 30 milestones: **12 background/preliminary milestones** and **18 narrative/innovation milestones**. The background joins channel theory, matrix representations, coherent operations and error measures into one input-output problem. The narrative builds the compiler, derives its cost, reconstructs the inversion obstruction, and then integrates the scope and significance of the result. Each phase moves from local objects to a global account.
+This is a common understanding map for the scientific contribution. It has exactly 30 milestones: **12 background/preliminary milestones** and **18 narrative/innovation milestones**. The background joins channel theory, matrix representations, coherent operations and error measures into one input-output problem. The narrative builds the compiler, derives its cost, reconstructs the inversion obstruction, and then connects statistical precision, block calibration and the scope of the frontier. Each phase moves from local objects to a global account.
 
 The sole educational anchor is John Watrous, *The Theory of Quantum Information* (2018), abbreviated **[W]**. The [Watrous bridge](WATROUS_BRIDGE.md) explains the relevant sections, notation translations and locally supplied steps. Sections cited below refer to that edition; they are entry points, not a requirement to read whole chapters. Niwa et al. (**[N]**), Gilyén et al. (**[G]**) and Chen–Yu–Zhang (**[C]**) are primary research dependencies, not additional educational anchors. The local proofs remain the authoritative statements of this project's assumptions and claims.
 
@@ -266,19 +266,19 @@ The map records understanding targets and dependencies. It contains no learner a
 
 - **ID and phase:** M29; narrative/innovation.
 - **Central question:** What remains after the inherited constructions and material restrictions are stated?
-- **Understanding target:** Separate the inherited Liouville programs, marginal-sensitive variance, QSVT and inversion theorem from the supported unital-case compiler and operational dimension frontier; explain the superseded preprint exponent, nonunital earlier hard family, and why virtual adjoints and ordered low-noise results are different claims.
+- **Understanding target:** Separate the inherited Liouville programs, marginal-sensitive variance, QSVT and inversion theorem from the supported unital-case compiler and operational dimension frontier; explain the superseded preprint exponent, nonunital earlier hard family, and why virtual adjoints and ordered low-noise results address different tasks. Use program fidelity and unitality to bound the Liouville signal in a fixed simulator.
 - **Dependencies and story role:** M12–M28; evaluates the assembled contribution against its actual antecedents and neighboring tasks.
 - **Conceptual connection:** Correct attribution and matched operational models determine the surviving scientific consequence.
-- **Source pointers:** [W] §§2.2, 3.3, 4.2.2; [related work](../references/RELATED_WORK.md), [interpretation](../science/interpretation.md).
+- **Source pointers:** [W] §§2.2, 3.3, 4.2.2; [related work](../references/RELATED_WORK.md), [program sensitivity bound](../science/precision-cost.md#why-the-hard-family-program-cannot-amplify-dimension), [interpretation](../science/interpretation.md).
 
 ### M30 — The complete fixed-accuracy frontier
 
 - **ID and phase:** M30; narrative/innovation.
 - **Central question:** What can now be concluded about converting physical channel access into coherent matrix access?
-- **Understanding target:** Connect the flat-marginal construction, complete block guarantee, robust inverse extraction and charged resources into the fixed-accuracy quadratic dimension law; preserve the suitable-time qualification, exponential qubit dependence, and open joint precision/time frontier while explaining the result's operational significance.
+- **Understanding target:** Connect inverse extraction to the fixed-accuracy dimension law. Derive how the unital dephasing pair and a complete-channel hybrid give the fixed-dimension precision bounds. Explain why averaging an unbiased calibration attains inverse error for the block target, and state the remaining joint gap.
 - **Dependencies and story role:** M12–M29; synthesizes the whole contribution and its limits without introducing a separate final curriculum.
 - **Conceptual connection:** The constructive and converse mechanisms meet on one interface: ordinary unital-channel calls must pay for the coherent capability they generate.
-- **Source pointers:** [W] §§2.2, 3.3, 4.2.2; [principal result](../README.md#principal-result), [resource frontier](../science/resources.md#what-the-resource-frontier-means), [matching regime and open questions](../science/dimension-lower-bound.md#what-is-matched-and-what-remains-open).
+- **Source pointers:** [W] §§2.2, 3.3, 4.2.2; [principal result](../README.md#principal-result), [resource frontier](../science/resources.md#what-the-resource-frontier-means), [matching regime and open questions](../science/dimension-lower-bound.md#what-is-matched-and-what-remains-open), [precision proofs](../science/precision-cost.md).
 
 [W]: https://cs.uwaterloo.ca/~watrous/TQI/
 [N]: https://arxiv.org/html/2506.24112v3
