@@ -8,6 +8,7 @@ The question is whether ordinary uses of an unknown physical channel can supply 
 | Build the mixed programs and evaluate their collision variance | [Evolution compiler](collision-compiler.md) |
 | Obtain a complete exact block unitary with controlled error | [Block encoding](block-encoding.md) |
 | Extract an unknown inverse and prove the dimension obstruction | [Dimension lower bound](dimension-lower-bound.md) |
+| Match the fixed-dimension accuracy and time costs | [Precision costs and fixed-dimension block compiler](precision-cost.md) |
 | Account for channel uses, known gates, synthesis and memory | [Resources](resources.md) |
 | See unitary and finite-noise consequences | [Examples](examples.md) |
 | Understand the matching regime and its limits | [Interpretation](interpretation.md) |

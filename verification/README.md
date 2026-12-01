@@ -16,11 +16,16 @@ Run from the repository root:
 
 ```bash
 python3 verification/verify.py --output verification/report.json
+python3 verification/verify_precision.py
 ```
 
 The script exits with status zero only when every declared diagnostic passes.
 It uses a fixed seed and records Python, NumPy, SciPy, platform, timestamp and
 residual tolerance in the JSON report. The script requires NumPy and SciPy.
+
+## Precision and time checks
+
+The separate precision script reconstructs the flag evolution for nearby dephasing rates and compares product total variation with its Pinsker bound. It constructs complete blocks with independently varied ancillary completions and verifies the relative-eigenphase discrimination step. A finite projective design checks the unbiased Choi estimator, and exact binomial averaging checks inverse-copy scaling in a dephasing example. Finally it compares program fidelity with Liouville sensitivity under a common simulator, including a nonunital reset as a negative control. These finite checks complement the [precision proof](../science/precision-cost.md).
 
 ## What is reconstructed
 

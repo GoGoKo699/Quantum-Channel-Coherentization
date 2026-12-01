@@ -1,6 +1,6 @@
 # Related work and the surviving contribution
 
-The task is to compile ordinary uses of an unknown unital channel into a physical channel close to a unitary encoding its Liouville matrix. The output must act coherently on arbitrary data and reference systems. The contribution is a dimension-optimal operational characterization at fixed precision: a marginal-sensitive construction gives $`\widetilde O(d^2/\delta)`$ ordinary queries, and a reduction to universal unitary inversion gives $`\Omega(d^2)`$ for constant-normalization blocks at fixed sufficiently small error. The precision dependence is not matched.
+The task is to compile ordinary uses of an unknown unital channel into a physical channel close to a unitary encoding its Liouville matrix. The output must act coherently on arbitrary data and reference systems. The contribution is a dimension-optimal operational characterization at fixed precision: a marginal-sensitive construction gives $`\widetilde O(d^2/\delta)`$ ordinary queries, and a reduction to universal unitary inversion gives $`\Omega(d^2)`$ for constant-normalization blocks at fixed sufficiently small error. The [precision analysis](../science/precision-cost.md) also matches both targets' fixed-dimension accuracy exponents and the evolution time exponent in its stated regime.
 
 ## The closest channel-spectral construction
 
@@ -19,7 +19,7 @@ For unital channels, $`k=1`$ supplies constant normalization and gives the $`\wi
 
 Version history matters to this comparison. [Version 1, dated 30 June 2025](https://arxiv.org/pdf/2506.24112v1), already displayed a $`\widetilde O(d^2/\delta)`$ constant-normalization scaling and a $`d^{2k}`$ prefactor in Theorem 1. [Version 2, dated 15 July 2025](https://arxiv.org/pdf/2506.24112v2), changed the prefactor to $`d^{2k+1}`$; the published version retains it. Thus the present scaling is not its first appearance in a preprint. The claim here is a justified unital-case refinement together with its operational dimension lower bound; the earlier, superseded prefactor is not used as an established generic-channel theorem.
 
-The current paper's Appendix D lower bound also has a relevant restriction. Its hard family in Eq. (D13) contains a trace-and-prepare reset on $`n-1`$ qubits, and is not unital. Its general-channel $`\Omega(dt^2/\delta)`$ conclusion does not by itself yield the unital lower bound needed here. The [dimension lower-bound proof](../science/dimension-lower-bound.md) instead uses unitary channels and the modern robust inversion theorem.
+The current paper's Appendix D lower bound also has a relevant restriction. Its hard family in Eq. (D13) contains a trace-and-prepare reset on $`n-1`$ qubits, and is not unital. Its general-channel $`\Omega(dt^2/\delta)`$ conclusion does not by itself yield the unital lower bound needed here. The [dimension lower-bound proof](../science/dimension-lower-bound.md) uses unitary channels and the modern robust inversion theorem. The [unital precision proof](../science/precision-cost.md) uses a dephasing family and shows why a fixed simulator with equally close program states cannot enlarge the coherent signal by a dimension factor when its outputs are unital.
 
 ## Moment-sensitive exponentiation and the inherited variance estimate
 
@@ -63,8 +63,14 @@ Zhu, Tang, Zhen, Li, Bai and Wang, *Simulation of Adjoints and Petz Recovery Map
 
 The present task asks for an approximate physical unitary on vectorized data in a larger Hilbert space. It neither exactly implements $`\mathcal E^{\dagger}`$ on density matrices for all channels nor returns only a signed expectation-value estimate. The no-go theorem and virtual protocol therefore do not subsume, and are not contradicted by, the unital coherentization result. The unitary subclass remains special because extracting $`U^{\dagger}`$ from the dilation is then a valid physical channel operation.
 
+## Sample-based amplification and averaged calibration
+
+Go, Kwon, Park, Patel and Wilde, [*Sample-based Hamiltonian and Lindbladian simulation*](https://arxiv.org/html/2412.02134v3), Theorem 5 and Lemma 7, develop the inverse-error lower bound by repeatedly invoking a simulator to distinguish two sample-encoded Hamiltonians. The [unital dephasing argument](../science/precision-cost.md) uses that amplification method, as does Niwa et al.'s Appendix D. Its hard family makes the whole adaptive ordinary-channel transcript a postprocessing of independent noise bits. The complete-block proof also handles arbitrary exact ancillary completions and uses only the forward compiled channel.
+
+The block upper bound uses unbiased tomography with a smooth canonical unitary completion. The same first-order cancellation appears in [*Quantum Measurement Lifting*](https://github.com/GoGoKo699/Quantum-Measurement-Lifting/blob/5c84a8ae4caf88a88ed056628f158c86795ffcd3/science/approximate-lifting.md#why-averaging-gives-inverse-query-error) for a full-rank detector's square-root instrument. Here the measured objects are Choi states and the approximation is to the entire unitary channel with a specified Liouville block. The sharp fixed-dimension guarantee and the separate collision bound are both available under ordinary forward access.
+
 ## Noisy-unitary purification and the open precision dependence
 
 Niwa, Yoshida and Murao, *Asymptotically optimal purification of noisy unitary channels in any dimension*, [arXiv:2608.26061v1](https://arxiv.org/abs/2608.26061v1), study an unknown unitary followed by depolarizing noise. They obtain leading-order purification and conjugation costs proportional to $`d^2p/\epsilon`$, optimizing over adaptive sequential strategies in the specified low-noise and large-query limits. This is a relevant neighboring transformation problem. Its ordered, leading-order statement is not a uniform $`\Omega(d^2/\delta)`$ theorem for the present compilation task at fixed nonzero noise. No such transfer is assumed here.
 
-The supported conclusion consequently remains specific: for ordinary access to unknown unital channels, constant-normalization coherent Liouville compilation has optimal quadratic dimension dependence at fixed sufficiently small precision, up to logarithmic factors. Determining its full joint dimension–precision frontier is left open.
+For ordinary unital-channel access, fixed-error dimension dependence and fixed-dimension precision dependence each have matching orders. The full joint frontier remains open.
